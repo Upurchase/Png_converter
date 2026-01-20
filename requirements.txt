@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+rembg[cpu]
+onnxruntime
+pillow
+python-multipart
+
